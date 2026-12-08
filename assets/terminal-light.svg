@@ -1,0 +1,128 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="320" viewBox="0 0 840 320" fill="none">
+  <style>
+    .mono {
+      font-family: ui-monospace, 'Cascadia Code', 'JetBrains Mono', 'Fira Code', SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+    }
+    .title {
+      font-size: 12px;
+      fill: #57606a;
+      letter-spacing: 0.02em;
+    }
+    .prompt-user {
+      font-size: 15px;
+      font-weight: 700;
+      fill: #0969da;
+    }
+    .prompt-at {
+      font-size: 15px;
+      font-weight: 400;
+      fill: #6e7781;
+    }
+    .prompt-host {
+      font-size: 15px;
+      font-weight: 700;
+      fill: #1f2328;
+    }
+    .divider {
+      font-size: 13px;
+      fill: #d0d7de;
+    }
+    .key {
+      font-size: 13.5px;
+      font-weight: 600;
+      fill: #0969da;
+    }
+    .val {
+      font-size: 13.5px;
+      fill: #1f2328;
+    }
+    .muted {
+      font-size: 13.5px;
+      fill: #57606a;
+    }
+    .accent {
+      font-size: 13.5px;
+      fill: #cf222e;
+    }
+    .cursor {
+      fill: #0969da;
+      animation: blink 1.15s steps(1, end) infinite;
+    }
+    @keyframes blink {
+      0%, 54% { opacity: 1; }
+      55%, 100% { opacity: 0; }
+    }
+  </style>
+
+  <!-- Window frame -->
+  <rect x="0.5" y="0.5" width="839" height="319" rx="12" fill="#ffffff" stroke="#d0d7de"/>
+
+  <!-- Top bar -->
+  <path d="M1 12.5C1 6.14873 6.14873 1 12.5 1H827.5C833.851 1 839 6.14873 839 12.5V38H1V12.5Z" fill="#f6f8fa"/>
+  <line x1="1" y1="38" x2="839" y2="38" stroke="#d8dee4"/>
+
+  <!-- Window controls -->
+  <circle cx="22" cy="19.5" r="5.5" fill="#ff5f56" opacity="0.85"/>
+  <circle cx="40" cy="19.5" r="5.5" fill="#ffbd2e" opacity="0.85"/>
+  <circle cx="58" cy="19.5" r="5.5" fill="#27c93f" opacity="0.85"/>
+
+  <!-- Window title -->
+  <text x="420" y="23.5" text-anchor="middle" class="mono title">rafi@idn — zsh — fastfetch</text>
+
+  <!-- Left geometric monogram / terminal emblem -->
+  <g transform="translate(52, 74)">
+    <rect x="0" y="0" width="196" height="196" rx="10" fill="#f6f8fa" stroke="#d8dee4"/>
+    <polygon points="98,22 162,98 98,174 34,98" fill="none" stroke="#0969da" stroke-width="1.2" opacity="0.35"/>
+    <polygon points="98,36 148,98 98,160 48,98" fill="none" stroke="#0969da" stroke-width="1.2" opacity="0.7"/>
+    <text x="98" y="109" text-anchor="middle" class="mono" font-size="44" font-weight="700" fill="#1f2328" letter-spacing="2">R</text>
+    <text x="14" y="22" class="mono" font-size="10" fill="#6e7781">01</text>
+    <text x="182" y="22" text-anchor="end" class="mono" font-size="10" fill="#cf222e">IDN</text>
+    <text x="14" y="182" class="mono" font-size="10" fill="#6e7781">UTC+7</text>
+    <text x="182" y="182" text-anchor="end" class="mono" font-size="10" fill="#0969da">v2.6</text>
+  </g>
+
+  <!-- Right fastfetch info -->
+  <g transform="translate(284, 84)">
+    <text x="0" y="0" class="mono">
+      <tspan class="prompt-user">rafi</tspan><tspan class="prompt-at">@</tspan><tspan class="prompt-host">github</tspan>
+    </text>
+    <text x="0" y="19" class="mono divider">──────────────────────────</text>
+
+    <text x="0" y="46" class="mono">
+      <tspan class="key">location</tspan><tspan x="92" class="val">Indonesia</tspan><tspan class="muted"> (UTC+7)</tspan>
+    </text>
+    <text x="0" y="72" class="mono">
+      <tspan class="key">craft</tspan><tspan x="92" class="val">mobile · web · ai tinkering</tspan>
+    </text>
+    <text x="0" y="98" class="mono">
+      <tspan class="key">stack</tspan><tspan x="92" class="val">Dart · TypeScript · Kotlin</tspan>
+    </text>
+    <text x="0" y="124" class="mono">
+      <tspan class="key">afk</tspan><tspan x="92" class="val">JRPGs · manga · late-night builds</tspan>
+    </text>
+    <text x="0" y="150" class="mono">
+      <tspan class="key">status</tspan><tspan x="92" class="accent">taking my time</tspan><tspan class="muted"> — building cool stuff</tspan>
+    </text>
+
+    <!-- Terminal color swatches -->
+    <g transform="translate(0, 174)">
+      <rect x="0" y="0" width="24" height="10" rx="2" fill="#d0d7de"/>
+      <rect x="30" y="0" width="24" height="10" rx="2" fill="#cf222e"/>
+      <rect x="60" y="0" width="24" height="10" rx="2" fill="#1a7f37"/>
+      <rect x="90" y="0" width="24" height="10" rx="2" fill="#9a6700"/>
+      <rect x="120" y="0" width="24" height="10" rx="2" fill="#0969da"/>
+      <rect x="150" y="0" width="24" height="10" rx="2" fill="#8250df"/>
+      <rect x="180" y="0" width="24" height="10" rx="2" fill="#1f2328"/>
+    </g>
+  </g>
+
+  <!-- Bottom prompt bar -->
+  <g transform="translate(52, 297)">
+    <text x="0" y="0" class="mono" font-size="12.5">
+      <tspan x="0" fill="#1a7f37">❯</tspan>
+      <tspan x="16" fill="#57606a">~/rafi</tspan>
+      <tspan x="72" fill="#1f2328">echo "yooooo!"</tspan>
+    </text>
+    <rect x="184" y="-11" width="7.5" height="14" rx="1" class="cursor"/>
+  </g>
+</svg>
